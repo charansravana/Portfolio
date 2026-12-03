@@ -100,7 +100,7 @@ const AboutPage = () => {
       year: "2022-2026",
       degree: "B.Tech in Computer Science",
       institution: "NIST University",
-      description: "Currently pursuing with focus on machine learning and software engineering"
+      description: "Completed with focus on machine learning and software engineering"
     },
     {
       year: "2018-2020",
